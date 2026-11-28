@@ -1,7 +1,11 @@
-# Ecoturismo Antioquia
+# 🏔️ Ecoturismo Antioquia
 
 Landing page de ecoturismo en Antioquia (Colombia): destinos ordenados por piso térmico, galería de
 fotos y mapa de rutas.
+
+**🌐 Sitio publicado: [ecoturismo-antioqueno.vercel.app](https://ecoturismo-antioqueno.vercel.app/)**
+
+![Página de inicio: "Antioquia, de 0 a 4080 metros de altitud", con el perfil de altitud de los destinos](docs/captura-inicio.png)
 
 **Es un ejercicio académico.** El sitio no ofrece servicios turísticos reales: no vende salidas, no
 hace reservas ni cobra. Lleva un aviso en todas las páginas, no se indexa en buscadores y sus textos
@@ -28,15 +32,23 @@ Los datos geográficos sí son reales y llevan su fuente: altitudes, accesos, fo
 - Pruebas con Vitest, Playwright y axe; Lighthouse CI.
 - Despliegue en Vercel.
 
-El proyecto sigue un flujo guiado por especificación. La especificación, el diseño, el plan y las
-tareas están en [`specs/001-landing-completa/`](specs/001-landing-completa/); las decisiones de
-arquitectura, en [`docs/adr/`](docs/adr/); y las reglas del proyecto, en [`CLAUDE.md`](CLAUDE.md).
+## Cómo se construyó
+
+El proyecto sigue un flujo guiado por especificación (Spec-Driven Development):
+
+- **Especificación, diseño, plan y tareas** en [`specs/001-landing-completa/`](specs/001-landing-completa/).
+- **12 decisiones de arquitectura (ADR)** documentadas en [`docs/adr/`](docs/adr/): stack, modelo de
+  contenido, islas sin framework, mapa con Leaflet, fuentes autoalojadas, herramientas de calidad,
+  despliegue en Vercel, entre otras.
+- **Dirección visual** en [`docs/design/`](docs/design/) y reglas del proyecto en [`CLAUDE.md`](CLAUDE.md).
 
 ## Comandos
 
 Requiere Node.js 22.12 o superior.
 
 ```bash
+git clone https://github.com/FajardoDaniel07/ecoturismo-antioquia.git
+cd ecoturismo-antioquia
 npm install
 npm run dev            # servidor local
 npm run build          # compilación de vista previa (no se despliega)
@@ -46,6 +58,7 @@ npm run test           # pruebas unitarias
 npm run test:build     # comprueba que la compilación falla cuando el contenido no es válido
 npm run test:e2e       # pruebas en navegador, con axe
 npm run test:lh        # Lighthouse en móvil
+npm run test:capturas  # capturas del hero y de las láminas de altitud
 ```
 
 ## Licencias y créditos
@@ -61,3 +74,7 @@ npm run test:lh        # Lighthouse en móvil
 - **Mapa base:** teselas de OpenStreetMap, con su atribución en el mapa.
 - **Fuentes:** Besley e Instrument Sans, bajo la SIL Open Font License 1.1; sus textos están en
   `src/assets/fonts/`.
+
+---
+
+Hecho por [Daniel Fajardo](https://github.com/FajardoDaniel07).
